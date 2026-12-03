@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rites Studio</title>
-<meta name="description" content="Rites Studio partners with creatives & communities to transform public spaces. Our mindful, human-centric design fosters connection & shared experience for all.">
+<meta name="description" content="Rites Studio designs ceremonial spaces for in-person gatherings in Amsterdam, built from reclaimed materials and made to be reused.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&display=swap" rel="stylesheet">
@@ -86,6 +86,7 @@ body.on-detail nav.scrolled .ham span{background:var(--black);}
 .hero-reel:focus-visible{outline:1px solid var(--accent);outline-offset:10px;}
 .hero-studio{display:block;letter-spacing:.04em;padding-left:.04em;font-family:var(--display);font-style:normal;font-weight:500;text-transform:lowercase;font-size:max(14px,calc(var(--reel-w) * .034));line-height:1;color:var(--off-white);opacity:0;transform:translateY(6px);transition:opacity 1.2s ease,transform 1.2s ease;pointer-events:none;}
 .hero-studio.on{opacity:1;transform:none;}
+.hero-line{position:relative;z-index:2;margin-top:clamp(18px,3vh,32px);font-family:var(--copy);font-style:italic;font-size:clamp(16px,1.8vw,22px);letter-spacing:.02em;color:var(--off-white);text-align:center;max-width:32ch;opacity:0;animation:up .9s cubic-bezier(.16,1,.3,1) 1.2s forwards;}
 @keyframes up{to{opacity:1;transform:none;}}
 
 /* HOME WORK GRID (dynamic image tiles, no text overlay) */
@@ -274,6 +275,7 @@ footer{border-top:1px solid var(--rule);padding:28px var(--pad);display:flex;jus
       <canvas id="hero-reel-cv" width="1060" height="730" aria-hidden="true"></canvas>
       <span class="hero-studio" id="hero-studio" aria-hidden="true">studio</span>
     </button>
+    <p class="hero-line">Ceremonial spaces built from reclaimed materials.</p>
   </section>
   <section class="home-grid-section">
     <h2 class="hg-label">Work</h2>
@@ -281,7 +283,7 @@ footer{border-top:1px solid var(--rule);padding:28px var(--pad);display:flex;jus
   </section>
   <section class="home-cta">
     <p class="home-cta-label">— work with us</p>
-    <h2 class="home-cta-headline">Got a space you want<br>to transform?</h2>
+    <h2 class="home-cta-headline">Want to create<br>something beautiful?</h2>
     <a class="home-cta-btn" data-page="contact" href="#contact">Start a conversation →</a>
   </section>
   <footer>
@@ -308,21 +310,11 @@ footer{border-top:1px solid var(--rule);padding:28px var(--pad);display:flex;jus
   <div class="about-hero">
     <h1>mission</h1>
     <div class="about-copy">
-      <p>Despite unprecedented levels of global interconnectedness, humanity has never been lonelier. We seem to have lost sight of what brings us joy and fulfillment. So caught up in presenting a perfect image, we often forget the purpose of our gatherings—the rites of human existence.</p>
-      <p>The ceremonies, rituals and spaces we invite others into have become commonplace and uninspired. We can change that together.</p>
-      <p>We transform spaces into sites for reflection, profound emotion, and shared human experience. Our work is intimate and small but leaves you with a feeling of something greater. We make places of pause, not of passing fascination. Places of gravity that bring together humanity.</p>
-      <p>Our process is rooted in fluid collaboration, adaptability, and experimentation, ensuring that every Rites Studio installation is a unique and responsive creation, born of its place. We are driven by a mission of mindfulness—to create work that enhances, not detracts from the community it's in.</p>
+      <p>Rites Studio was created out of a desire to bring people together in a way that had gravity. Historically, humanity has always come together in ways that were ceremonial, powerful, memorable. These were the rites of human existence. Today, we gather rarely, and with little passion. This studio builds spaces to change that, and each one has an afterlife, designed to come apart so it can live again. Nothing is discarded.</p>
       <div class="about-byline">
         <span>Bobby Esposito — Founder</span>
       </div>
     </div>
-  </div>
-  <div class="approach">
-    <p class="approach-label">— our approach</p>
-    <div class="approach-item"><span class="approach-word-wrap"><span class="approach-num">01</span><span class="approach-word">mindfulness</span></span></div>
-    <div class="approach-item"><span class="approach-word-wrap"><span class="approach-num">02</span><span class="approach-word">collaboration</span></span></div>
-    <div class="approach-item"><span class="approach-word-wrap"><span class="approach-num">03</span><span class="approach-word">experimentation</span></span></div>
-    <div class="approach-item"><span class="approach-word-wrap"><span class="approach-num">04</span><span class="approach-word">inclusivity</span></span></div>
   </div>
   <footer>
     <span class="ft-copy">© 2026 Rites Studio</span>
@@ -334,8 +326,8 @@ footer{border-top:1px solid var(--rule);padding:28px var(--pad);display:flex;jus
 <div class="page" id="p-contact">
   <div class="contact-ticker-wrap">
     <div class="contact-ticker">
-      <span class="contact-ticker-inner">remix your reality &nbsp;~&nbsp; remix your reality &nbsp;~&nbsp; remix your reality &nbsp;~&nbsp;</span>
-      <span class="contact-ticker-inner">remix your reality &nbsp;~&nbsp; remix your reality &nbsp;~&nbsp; remix your reality &nbsp;~&nbsp;</span>
+      <span class="contact-ticker-inner">come together &nbsp;~&nbsp; come together &nbsp;~&nbsp; come together &nbsp;~&nbsp; come together &nbsp;~&nbsp;</span>
+      <span class="contact-ticker-inner">come together &nbsp;~&nbsp; come together &nbsp;~&nbsp; come together &nbsp;~&nbsp; come together &nbsp;~&nbsp;</span>
     </div>
   </div>
   <div class="contact-body">
@@ -343,12 +335,12 @@ footer{border-top:1px solid var(--rule);padding:28px var(--pad);display:flex;jus
       <img class="contact-portrait" src="images/about/bobby-esposito.jpg" alt="Bobby Esposito">
       <h2>areas of expertise</h2>
       <ul class="exp-list">
-        <li>[ Architecture ]</li><li>[ Design Consulting ]</li><li>[ Art Installations ]</li>
-        <li>[ Immersive Experiences ]</li><li>[ Temporary Structures ]</li><li>[ Event Curation ]</li><li>[ Pop-Ups ]</li>
+        <li>[ Ceremonial Spaces ]</li><li>[ Installations ]</li><li>[ Events ]</li>
+        <li>[ Brand Experiences ]</li><li>[ Product Design ]</li>
       </ul>
     </div>
     <div class="contact-right">
-      <p>We partner with creatives, communities, and institutions to transform public spaces. If you want to work with us on a project, we'd love to hear from you.</p>
+      <p>If you have a space you want to transform or an idea you want to bring to life, let us know. We'll help make it real.</p>
       <form class="contact-form" id="contact-form" action="https://formspree.io/f/mgoddger" method="POST">
         <span class="contact-form-label">name</span>
         <input type="text" name="name" placeholder="Your name" required>
@@ -358,7 +350,7 @@ footer{border-top:1px solid var(--rule);padding:28px var(--pad);display:flex;jus
         <textarea name="message" placeholder="Tell us about your project..." required></textarea>
         <button type="submit" class="contact-submit">Send message</button>
       </form>
-      <div class="form-success" id="form-success">Thank you — we'll be in touch.</div>
+      <div class="form-success" id="form-success">Thank you. We'll be in touch.</div>
       <a style="margin-top:32px;display:block;font-family:var(--copy);font-style:italic;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--warm-grey);transition:color .2s;cursor:none;" href="https://www.instagram.com/rites.studio/" target="_blank" rel="noopener">↗ Follow on Instagram</a>
     </div>
   </div>
